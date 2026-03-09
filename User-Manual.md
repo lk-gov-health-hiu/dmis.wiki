@@ -6,532 +6,572 @@
 ## Table of Contents
 
 1. [Introduction](#1-introduction)
-2. [Getting Started](#2-getting-started)
-   - [Logging In](#21-logging-in)
-   - [Navigating the Interface](#22-navigating-the-interface)
-   - [Dashboard Overview](#23-dashboard-overview)
-   - [Switching Institutions](#24-switching-institutions)
-   - [Logging Out & Session Timeout](#25-logging-out--session-timeout)
-3. [Navigation Menu](#3-navigation-menu)
-4. [Document Management](#4-document-management)
-   - [File Management](#41-file-management)
-   - [Letter Management](#42-letter-management)
-   - [Mail Branch Operations](#43-mail-branch-operations)
-   - [Unit-Level Letters](#44-unit-level-letters)
-5. [Institutional Letter Workflows](#5-institutional-letter-workflows)
-   - [Incoming Letter Registry](#51-incoming-letter-registry)
-   - [Accepting Assigned Letters](#52-accepting-assigned-letters)
-   - [Copy & Forward Letters](#53-copy--forward-letters)
-   - [Generating Outgoing Letters](#54-generating-outgoing-letters)
-6. [Institution Administration](#6-institution-administration)
-   - [Managing Your Institution](#61-managing-your-institution)
-   - [Managing Users](#62-managing-users)
-   - [Managing User Privileges](#63-managing-user-privileges)
-7. [National Administration](#7-national-administration)
-   - [Managing All Institutions](#71-managing-all-institutions)
-   - [Managing Areas](#72-managing-areas)
-   - [Bulk Operations](#73-bulk-operations)
-8. [Reports & Analytics](#8-reports--analytics)
-   - [Institutional Reports](#81-institutional-reports)
-   - [National Reports](#82-national-reports)
-9. [User Profile & Account Settings](#9-user-profile--account-settings)
-10. [User Roles & Privileges Reference](#10-user-roles--privileges-reference)
-11. [Troubleshooting](#11-troubleshooting)
+2. [Logging In](#2-logging-in)
+3. [Home — Dashboard](#3-home--dashboard)
+4. [Files](#4-files)
+   - [New File](#41-new-file)
+   - [Search File](#42-search-file)
+   - [File Ledger](#43-file-ledger)
+   - [Receive Files](#44-receive-files)
+5. [Search Letters](#5-search-letters)
+6. [Receive Letters](#6-receive-letters)
+   - [Record a New Received Letter](#61-record-a-new-received-letter)
+   - [New Letter Registry](#62-new-letter-registry)
+   - [To Receive Letters List](#63-to-receive-letters-list)
+   - [Received Letter Registry](#64-received-letter-registry)
+   - [Accept Letters](#65-accept-letters)
+7. [Letter Actions](#7-letter-actions)
+   - [Assign Letters](#71-assign-letters)
+   - [Assigned Registry](#72-assigned-registry)
+   - [Copy/Forward Registry](#73-copyforward-registry)
+8. [Mail Branch](#8-mail-branch)
+   - [New Letter](#81-new-letter)
+   - [Mail Register](#82-mail-register)
+9. [Create](#9-create)
+   - [New Letter](#91-new-letter)
+   - [New Internal Memo](#92-new-internal-memo)
+   - [Letter Creation Registry](#93-letter-creation-registry)
+10. [My Letters](#10-my-letters)
+    - [Accept Assigned Letters](#101-accept-assigned-letters)
+    - [My Assigned & Accepted Letter List](#102-my-assigned--accepted-letter-list)
+    - [Receive Copy/Forwarded Letters](#103-receive-copyforwarded-letters)
+    - [My Received Copy/Forwarded Letters](#104-my-received-copyforwarded-letters)
+11. [Reports](#11-reports)
+12. [Administration](#12-administration)
+    - [Institution Administration](#121-institution-administration)
+    - [National Administration](#122-national-administration)
+13. [Help](#13-help)
+14. [User Roles & Privileges Reference](#14-user-roles--privileges-reference)
+15. [Troubleshooting](#15-troubleshooting)
 
 ---
 
 ## 1. Introduction
 
-The **Document Management Information System (DMIS)** is a web-based application designed for managing official documents, letters, and files within health institutions. It provides a structured workflow for:
+The **Document Management Information System (DMIS)** is a web-based application for managing official correspondence and documents within health institutions. It provides structured workflows for:
 
 - Recording and tracking **received letters** (by post or by hand)
-- Managing **outgoing letters** generated within the system
-- Tracking **file** movement between departments and institutions
-- **Assigning** correspondence to staff members and recording actions taken
+- **Assigning** correspondence to staff and recording actions taken
 - **Forwarding and routing** letters to other institutions, units, or persons
-- Generating **reports and analytics** on document activity
-
-DMIS supports multiple institutions operating under a national health authority, with role-based access control ensuring each user sees only what they are authorized to access.
+- Managing **outgoing letters and internal memos**
+- Tracking **physical files** between departments and institutions
+- Generating **reports** on document and correspondence activity
 
 ---
 
-## 2. Getting Started
+## 2. Logging In
 
-### 2.1 Logging In
-
-1. Open your web browser and navigate to the DMIS application URL provided by your system administrator.
+1. Open your web browser and go to the DMIS URL provided by your system administrator.
 2. Enter your **Username** and **Password**.
 3. Click **Login**.
 
 > If you have forgotten your password, contact your Institution Administrator or System Administrator to have it reset.
 
-### 2.2 Navigating the Interface
-
-After login, you will see:
-
-- **Top navigation bar** — Application name, user context, and quick-access controls.
-- **Left/top menu** — Main navigation links, dynamically shown based on your assigned privileges.
-- **Main content area** — The active page or dashboard.
-
-### 2.3 Dashboard Overview
-
-The home page (`/index.xhtml`) displays your **Institution Dashboard**, which shows a summary of document activity for your institution, including pending letters, recent actions, and key statistics.
-
-- **National users** see a national-level dashboard with aggregated data across all institutions.
-- **Institutional users** see data scoped to their own institution.
-
-### 2.4 Switching Institutions
-
-If your account is associated with multiple institutions:
-
-1. Go to **My Profile → Change Logged Institution** (`/webUser/change_logged_institute.xhtml`).
-2. Select the institution you wish to work under.
-3. The interface will refresh to reflect that institution's data.
-
-### 2.5 Logging Out & Session Timeout
-
-- To log out, use the **Logout** link in the navigation bar.
-- Sessions automatically expire after **60 minutes** of inactivity. You will be redirected to the timeout page (`/timeout.xhtml`) and prompted to log in again.
+Sessions automatically expire after **60 minutes** of inactivity. You will be redirected to a timeout page and must log in again. Any unsaved work will be lost.
 
 ---
 
-## 3. Navigation Menu
+## 3. Home — Dashboard
 
-The menu is role-based. Depending on your assigned privileges, you will see some or all of the following sections:
+After logging in, the **Home** dashboard is displayed. It shows a live summary of your current workload:
 
-| Menu Section | Description | Required Privilege |
-|---|---|---|
-| **Dashboard** | Home page with summary statistics | (All users) |
-| **File Management** | Create, search, transfer, and receive files | `File_Management` |
-| **Mail Management** | Record, assign, and track received letters | `Institutional_Mail_Management` |
-| **Mail Branch** | Postal/mail branch letter operations | `Mail_Branch_Mail_Management` |
-| **Reports** | Institution and national reports | Varies |
-| **Institution Admin** | Manage users, preferences, and settings | `Institution_Administration` |
-| **National Admin** | Manage all institutions, areas, and users | `System_Administration` |
-| **My Profile** | Personal account settings | (All users) |
-
----
-
-## 4. Document Management
-
-### 4.1 File Management
-
-Files represent physical or electronic folders/dockets that move between staff members and departments.
-
-#### Creating a New File
-
-1. Navigate to **File Management → New File** (`/document/file.xhtml`).
-2. Fill in the required fields:
-   - **File Number** — Unique identifier for the file.
-   - **Subject / Description** — Brief description of the file's contents.
-   - **Responsible Institution** — The owning institution.
-   - **Date Created** — Date the file was opened.
-3. Click **Save** to create the file.
-
-#### Searching for a File
-
-1. Navigate to **File Management → Search Files** (`/document/file_search.xhtml`).
-2. Enter the file number or any known details.
-3. Click **Search** to retrieve matching records.
-4. Click on a result to open **File View** (`/document/file_view.xhtml`) for full details.
-
-#### Viewing the File Ledger
-
-The **File Ledger** (`/document/file_ledger.xhtml`) provides a registry of all files and their current status and location. Use this to audit file movements.
-
-#### Transferring a File
-
-1. Open the file from search results or the ledger.
-2. Use the **Transfer** action to assign the file to another user or institution.
-3. The receiving party must **receive** the file to confirm the transfer.
-
-#### Receiving a File
-
-1. Navigate to **File Management → Receive Files** (`/document/file_receive.xhtml`).
-2. Files transferred to your institution or user account will be listed here.
-3. Select the file and click **Receive / Accept** to confirm receipt.
-
-#### Retiring a File
-
-When a file is no longer active, it can be retired (archived) to remove it from active workloads. Open the file and use the **Retire** action (requires `Retire_File` privilege).
-
----
-
-### 4.2 Letter Management
-
-Letters represent incoming or outgoing correspondence managed at the institutional level.
-
-#### Recording a Received Letter
-
-1. Navigate to **Mail Management → Add Letter** (`/document/letter.xhtml`).
-2. Complete the form:
-   - **Letter Date** — Date on the letter itself.
-   - **Received Date** — Date your institution received the letter.
-   - **Method of Receipt** — By post, by hand, email, etc.
-   - **Registration Number** — The letter's unique reference number.
-   - **From Institution / Person** — Who sent the letter.
-   - **Subject** — Brief description of the letter's subject.
-   - **Attachments** — Upload any scanned copies if available.
-3. Click **Save**.
-
-#### Searching Letters
-
-1. Navigate to **Mail Management → Search Letters** (`/document/letter_search.xhtml`).
-2. Apply filters: date range, registration number, sender, subject, status.
-3. Click **Search** to view results.
-4. Click a result to open **Letter View** (`/document/letter_view.xhtml`).
-
-#### Viewing the Letter List
-
-Navigate to **Mail Management → Letter List** (`/document/letter_list.xhtml`) to see all letters in the system for your institution, with filtering and sorting options.
-
-#### Adding Actions to a Letter
-
-Once a letter is assigned to you:
-
-1. Open the letter from your assigned letters list.
-2. Use the **Add Action** section to record what action was taken (e.g., replied, forwarded to department).
-3. Actions are date-stamped and logged for audit purposes.
-4. Use **Remove Action** if an action was entered in error (requires `Remove_Actions_To_Letter` privilege).
-
----
-
-### 4.3 Mail Branch Operations
-
-The Mail Branch module is designed for staff managing physical incoming and outgoing post.
-
-#### Recording a Mail Branch Letter
-
-1. Navigate to **Mail Branch → Add Letter** (`/document/letter_mail_branch.xhtml`).
-2. Fill in the postal details:
-   - **Envelope / Postal Number**
-   - **Date Received at Mail Branch**
-   - **Addressed To** (department or person)
-   - **From** (external sender)
-3. Click **Save**.
-4. View the entry in **Mail Branch Letter View** (`/document/letter_mail_branch_view.xhtml`).
-
-#### Registering Mail Branch Sent Items
-
-Navigate to **Mail Branch → Register Sent Items** (`/institution/register_mail_branch_sent.xhtml`) to log outgoing post dispatched from the mail branch.
-
----
-
-### 4.4 Unit-Level Letters
-
-Unit-level letters allow individual departments or units within an institution to manage their own letter registry independently.
-
-| Action | Page |
+| Panel | Description |
 |---|---|
-| Add Unit Letter | `/document/unit_letter_add.xhtml` |
-| Edit Unit Letter | `/document/unit_letter_edit.xhtml` |
-| List Unit Letters | `/document/unit_letter_list.xhtml` |
-| View Unit Letter | `/document/unit_letter_view.xhtml` |
+| **Letters assigned to me — To Accept** | Count of letters assigned to you that you have not yet accepted |
+| **Letters assigned to me — Accepted today** | Count of letters you accepted today |
+| **Letters sent to [Your Institution] — To Accept** | Count of letters sent to your institution pending acceptance |
+| **Letters sent to [Your Institution] — Accepted today** | Count accepted by your institution today |
+
+Both panels include a **To accept** button that takes you directly to your acceptance queue.
+
+> Counts shown are for the **current month**.
+
+You can return to the Home dashboard at any time by clicking **Home** in the navigation menu.
 
 ---
 
-## 5. Institutional Letter Workflows
+## 4. Files
 
-### 5.1 Incoming Letter Registry
+The **Files** menu manages physical or electronic dockets/folders that move between staff members and institutions.
 
-All letters received by the institution are recorded in the **Incoming Letters Registry** (`/institution/letter_received_registry.xhtml`). This provides a central view of all correspondence and its current status (pending assignment, assigned, actioned, etc.).
+### 4.1 New File
 
-To register receipt of a new incoming letter:
+**Menu:** Files → New File
 
-1. Navigate to **Mail Management → Receive & Register** (`/institution/letter_receive_register.xhtml`).
-2. Select the letter from the list of letters pending formal registration.
-3. Confirm the received date and click **Register**.
+Use this to open a new file in the system.
 
-To receive letters into your queue generally:
+1. Click **Files → New File**.
+2. Fill in the required fields:
+   - **File Number** — Unique reference number for the file.
+   - **Subject / Description** — Brief summary of the file's purpose.
+   - **Responsible Institution** — The institution that owns this file.
+   - **Date Created** — The date the file was opened.
+3. Click **Save**.
 
-- Navigate to **Mail Management → Receive Letters** (`/institution/receive_letters.xhtml`).
+The file is now registered and can be searched, transferred, and tracked.
 
 ---
 
-### 5.2 Accepting Assigned Letters
+### 4.2 Search File
 
-When an administrator or senior user assigns a letter to you, it appears in your assigned letters queue.
+**Menu:** Files → Search File
 
-#### Accepting a Single Assigned Letter
+Use this to locate an existing file.
 
-1. Navigate to **Mail Management → Accept My Assigned Letters** (`/institution/accept_my_assigned_letters.xhtml`).
-2. Review the list of letters assigned to you.
-3. Click **Accept** next to a letter to acknowledge it.
-4. Accepted letters move to your **Accepted Letters** view (`/institution/accepted_my_assigned_letters.xhtml`).
+1. Click **Files → Search File**.
+2. Enter the file number or any known detail (subject, institution, date range).
+3. Click **Search**.
+4. Click on a result to open the full file record.
 
-#### Bulk Assignment (Administrators)
+---
 
-Administrators can assign multiple letters at once:
+### 4.3 File Ledger
 
-1. Navigate to **Mail Management → Assign Letters** (`/institution/assign_multiple_letters.xhtml`).
-2. Select one or more letters from the list.
+**Menu:** Files → File Ledger
+
+The File Ledger is a complete registry of all files and their current location and status. Use it to:
+
+- Audit where a file currently is.
+- View the movement history of a file.
+- Identify files that are overdue for action.
+
+---
+
+### 4.4 Receive Files
+
+**Menu:** Files → Receive Files
+
+When a file has been transferred to your institution or user account, it appears here for you to formally receive.
+
+1. Click **Files → Receive Files**.
+2. A list of files awaiting your receipt is shown.
+3. Select the file and click **Receive / Accept** to confirm you have taken custody of it.
+
+---
+
+## 5. Search Letters
+
+**Menu:** Search Letters (top-level menu item)
+
+A quick search across all letters your institution has access to.
+
+1. Click **Search Letters** in the menu bar.
+2. Apply any combination of filters:
+   - Date range (letter date or received date)
+   - Registration number
+   - Sender (institution or person)
+   - Subject keywords
+   - Status (pending, assigned, actioned, etc.)
+3. Click **Search** to view matching results.
+4. Click a letter in the results to open its full detail view.
+
+---
+
+## 6. Receive Letters
+
+The **Receive Letters** menu covers the full process of bringing incoming correspondence into the system.
+
+### 6.1 Record a New Received Letter
+
+**Menu:** Receive Letters → Record a New Received Letter
+
+Use this to enter a letter that has just been received at your unit.
+
+1. Click **Receive Letters → Record a New Received Letter**.
+2. Complete the form:
+   - **Letter Date** — The date written on the letter.
+   - **Received Date** — The date your institution received it.
+   - **Method of Receipt** — By post, by hand, email, etc.
+   - **Registration Number** — The letter's unique reference.
+   - **From** — Sending institution or person.
+   - **Subject** — Brief description of the letter's content.
+   - **Attachments** — Upload a scanned copy if available.
+3. Click **Save**.
+
+The letter is now recorded and can be assigned to a staff member for action.
+
+---
+
+### 6.2 New Letter Registry
+
+**Menu:** Receive Letters → New Letter Registry
+
+The New Letter Registry shows letters that have been recorded but not yet formally registered/receipted by the institution. Use this to complete the registration step for recently recorded letters.
+
+1. Click **Receive Letters → New Letter Registry**.
+2. Select a letter from the list.
+3. Confirm the received date and details.
+4. Click **Register** to move it into the institution's main incoming registry.
+
+---
+
+### 6.3 To Receive Letters List
+
+**Menu:** Receive Letters → To Receive Letters List
+
+This lists all letters that have been sent or routed to your institution and are waiting for you to formally receive them. These are letters initiated by other institutions.
+
+1. Click **Receive Letters → To Receive Letters List**.
+2. Review each pending letter's details.
+3. Click **Receive** to acknowledge and bring it into your institution's registry.
+
+---
+
+### 6.4 Received Letter Registry
+
+**Menu:** Receive Letters → Received Letter Registry
+
+A full registry of all letters that have been formally received and registered by your institution. Use this as the central record of all incoming correspondence.
+
+- Filter by date, sender, status, or reference number.
+- Click any letter to view its full details, assignment history, and action log.
+
+---
+
+### 6.5 Accept Letters
+
+**Menu:** Receive Letters → Accept Letters
+
+This is specifically for accepting letters that have been sent directly to your institution (as distinct from letters assigned to individual staff). See also [My Letters → Accept Assigned Letters](#101-accept-assigned-letters) for personally assigned letters.
+
+1. Click **Receive Letters → Accept Letters**.
+2. The list shows letters addressed to your institution pending acceptance.
+3. Click **Accept** on each letter to confirm institutional receipt.
+
+---
+
+## 7. Letter Actions
+
+The **Letter Actions** menu covers what happens to letters after they have been received — assigning them to staff and tracking forwards and copies.
+
+### 7.1 Assign Letters
+
+**Menu:** Letter Actions → Assign Letters
+
+Administrators use this to assign one or more letters to a staff member for action.
+
+1. Click **Letter Actions → Assign Letters**.
+2. Select the letter(s) you want to assign. Use the checkboxes to select multiple letters at once.
 3. Choose the staff member to assign them to.
 4. Click **Assign**.
 
+The assigned user will see the letter(s) in their **Accept Assigned Letters** queue.
+
 ---
 
-### 5.3 Copy & Forward Letters
+### 7.2 Assigned Registry
 
-Letters can be copied or forwarded to other institutions, units, or persons. This creates a routing record for each destination.
+**Menu:** Letter Actions → Assigned Registry
 
-#### Registering a Copy/Forward
+A registry showing all letters that have been assigned, to whom, and their current status (pending acceptance, accepted, actioned). Use this to monitor outstanding assignments across your team.
 
-1. Navigate to **Mail Management → Copy/Forward Register** (`/institution/letter_copy_forward_register.xhtml`).
-2. Select the letter to be forwarded.
-3. Choose the destination(s) — institution, unit, or individual.
+---
+
+### 7.3 Copy/Forward Registry
+
+**Menu:** Letter Actions → Copy/Forward Registry
+
+Shows all letters that have been copied or forwarded to other institutions, units, or persons, along with their delivery and acceptance status.
+
+To forward a letter to another destination:
+
+1. Open the letter from any letter list or registry.
+2. Use the **Copy/Forward** action within the letter detail view.
+3. Select destination(s) — institution, unit, or individual.
 4. Click **Send**.
 
-#### Accepting Forwarded Letters
-
-When another institution forwards a letter to you:
-
-1. Navigate to **Mail Management → Accept Copy/Forwarded Letters** (`/institution/accept_copy_forwards.xhtml`) — to accept letters sent to your institution.
-2. Or go to **Accept My Copy/Forwarded Letters** (`/institution/accept_my_copy_forwarded_letters.xhtml`) — to accept letters specifically addressed to you personally.
-3. Click **Accept** to acknowledge receipt.
-4. Accepted forwards appear in **Accepted Copy/Forwarded Letters** (`/institution/accepted_my_copy_forwarded_letters.xhtml`).
-
-#### Adding a New Letter to the Registry
-
-To add a fresh letter entry into the institutional registry:
-
-1. Navigate to **Mail Management → New Letter Registry** (`/institution/registry_new_letter.xhtml`).
-2. Enter all relevant details and save.
+The letter will appear in the recipient's [Receive Copy/Forwarded Letters](#103-receive-copyforwarded-letters) queue.
 
 ---
 
-### 5.4 Generating Outgoing Letters
+## 8. Mail Branch
 
-The system can generate formal outgoing letters from within DMIS.
+The **Mail Branch** menu is for staff managing incoming and outgoing physical post through a centralised mail room or postal branch.
 
-1. Navigate to **Mail Management → Generate Letter** (`/document/letter_generate.xhtml`).
-2. Fill in:
-   - **From Institution** — Your institution.
+### 8.1 New Letter
+
+**Menu:** Mail Branch → New Letter
+
+Record an incoming letter received at the mail branch before it is distributed internally.
+
+1. Click **Mail Branch → New Letter**.
+2. Fill in the postal details:
+   - **Envelope / Postal Reference Number**
+   - **Date Received at Mail Branch**
+   - **Addressed To** — Department or named person.
+   - **From** — External sender.
+3. Click **Save**.
+
+---
+
+### 8.2 Mail Register
+
+**Menu:** Mail Branch → Mail Register
+
+A register of all items processed through the mail branch — both incoming (received from post) and outgoing (dispatched). Use this to:
+
+- Confirm that a postal item was received at the mail branch.
+- Record outgoing post dispatched on a given date.
+- Resolve queries about whether correspondence was sent or received.
+
+---
+
+## 9. Create
+
+The **Create** menu is for generating new outgoing correspondence from within DMIS.
+
+### 9.1 New Letter
+
+**Menu:** Create → New Letter
+
+Generate a formal outgoing letter.
+
+1. Click **Create → New Letter**.
+2. Complete the fields:
+   - **From Institution** — Your institution (pre-filled).
    - **To** — Destination institution(s) or person(s).
-   - **Subject and Body** — Letter content.
+   - **Subject** — Letter subject line.
+   - **Body** — Letter content.
    - **Date** — Letter date.
-3. Click **Generate** to create and save the letter.
-4. Preview the generated letter via **View Generated Letter** (`/document/letter_generate_view.xhtml`).
-5. The letter is tracked in the system and can be used as a reference in future routing.
+3. Click **Generate**.
+4. The letter is saved in the system and can be viewed, printed, or used as a reference in routing.
 
 ---
 
-## 6. Institution Administration
+### 9.2 New Internal Memo
 
-Access: **Institution Admin** menu (requires `Institution_Administration` privilege)
+**Menu:** Create → New Internal Memo
 
-### 6.1 Managing Your Institution
+Create an internal memo for circulation within your institution.
 
-#### Viewing & Editing Institution Details
-
-1. Navigate to **Institution Admin → Institution** (`/institution/admin/institution.xhtml`).
-2. Update the institution's name, address, contact details, and classification.
+1. Click **Create → New Internal Memo**.
+2. Fill in the memo details: recipient(s), subject, body, and date.
 3. Click **Save**.
 
-#### Preferences
+---
 
-Adjust institution-level settings and defaults at **Institution Admin → Preferences** (`/institution/admin/preferences.xhtml`).
+### 9.3 Letter Creation Registry
 
-#### Managing Authorized Areas & Institutions
+**Menu:** Create → Letter Creation Registry
 
-- **Authorized Areas** — Define which geographic areas your institution can operate in.
-- **Authorized Institutions** — Define which external institutions your staff can interact with.
-
-Both are managed from the Institution Admin section.
+A registry of all outgoing letters and memos generated through the system. Use this to track letters you have created, review their status, and confirm they were received by the destination.
 
 ---
 
-### 6.2 Managing Users
+## 10. My Letters
 
-#### Adding a New User
+The **My Letters** menu shows correspondence specifically assigned to you personally, as distinct from institution-wide queues.
 
-1. Navigate to **Institution Admin → New User** (`/institution/admin/user_new.xhtml`).
-2. Fill in:
-   - **Full Name**
-   - **Username** — Must be unique.
-   - **Email Address**
-   - **Role** — Institutional user.
-   - **Initial Password**
-3. Click **Save**. The user can now log in.
+### 10.1 Accept Assigned Letters
 
-#### Listing and Editing Users
+**Menu:** My Letters → Accept Assigned Letters
 
-- **User List** (`/institution/admin/user_list.xhtml`) — View all users in your institution.
-- **Edit User** (`/institution/admin/user_edit.xhtml`) — Modify user details.
-- **Change Password** (`/institution/admin/user_password.xhtml`) — Reset a user's password.
+Letters that an administrator or senior user has specifically assigned to you appear here.
+
+1. Click **My Letters → Accept Assigned Letters**.
+2. Review each letter — you can view its details before accepting.
+3. Click **Accept** to acknowledge you have received the assignment.
+4. Once accepted, the letter moves to your [Assigned & Accepted Letter List](#102-my-assigned--accepted-letter-list).
+
+> Accepting a letter means you take responsibility for actioning it. You should record any actions you take (see the letter detail view).
 
 ---
 
-### 6.3 Managing User Privileges
+### 10.2 My Assigned & Accepted Letter List
 
-1. Navigate to **Institution Admin → User Privileges** (`/institution/admin/user_privileges.xhtml`).
-2. Select the user from the list.
-3. Check or uncheck privileges from the privilege tree.
-4. Click **Save** to apply changes.
+**Menu:** My Letters → My Assigned & Accepted Letter List
 
-> See [Section 10](#10-user-roles--privileges-reference) for a full list of available privileges.
+A full list of all letters that have been assigned to you and that you have accepted. Use this as your personal workload view.
+
+- Filter by date, status, or subject.
+- Click a letter to open it, record an action, or view its history.
+
+#### Recording an Action on a Letter
+
+1. Open the letter from this list.
+2. In the **Actions** section, click **Add Action**.
+3. Describe the action taken (e.g., replied, escalated, filed).
+4. Click **Save**. The action is date-stamped and logged.
 
 ---
 
-## 7. National Administration
+### 10.3 Receive Copy/Forwarded Letters
 
-Access: **National Admin** menu (requires `System_Administration` privilege)
+**Menu:** My Letters → Receive Copy/Forwarded Letters
 
-### 7.1 Managing All Institutions
+When another institution or user forwards or copies a letter to you personally, it appears here for acceptance.
 
-#### Viewing All Institutions
+1. Click **My Letters → Receive Copy/Forwarded Letters**.
+2. Review the list of forwarded letters pending your acceptance.
+3. Click **Accept** to bring the letter into your personal accepted list.
 
-Navigate to **National Admin → Institution List** (`/national/admin/institution_list.xhtml`) to see all registered institutions across the country.
+---
 
-Click an institution to view details or edit. Use **Institutions with Users** (`/national/admin/institution_list_with_users.xhtml`) to see which users are registered at each institution.
+### 10.4 My Received Copy/Forwarded Letters
 
-#### Creating an Institution
+**Menu:** My Letters → My Received Copy/Forwarded Letters
 
-1. Navigate to **National Admin → Institution** (`/national/admin/institution.xhtml`).
-2. Enter the institution's name, type, address, and associated area.
-3. Click **Save**.
+A list of all copy/forwarded letters you have accepted. Use this to:
 
-#### National User Management
+- Review letters forwarded to you from other institutions.
+- Record actions taken in response.
+- Track the history of forwarded correspondence.
 
-| Action | Page |
+---
+
+## 11. Reports
+
+**Menu:** Reports (top-level menu item)
+
+The Reports section provides summaries and analytics on document and correspondence activity.
+
+### Institutional Reports
+
+After clicking **Reports**, you are taken to the institution reports dashboard. Available reports include:
+
+| Report | Description |
 |---|---|
-| Create New User | `/national/admin/user_new.xhtml` |
-| List All Users | `/national/admin/user_list.xhtml` |
-| Edit User | `/national/admin/user_edit.xhtml` |
-| Reset Password | `/national/admin/user_password.xhtml` |
-| Manage Privilege Tree | `/national/admin/privileges.xhtml` |
-| Assign User Privileges | `/national/admin/user_privileges.xhtml` |
-| Bulk Privilege Assignment | `/national/admin/multiple_user_privilages.xhtml` |
+| Received Letters Summary | Count and list of letters received within a date range |
+| Assignment Reports | Letters assigned to staff with current status |
+| Pending Actions | Letters waiting for action by staff |
+| Forwarded/Copied Letters | Routing history for forwarded correspondence |
+| File Movement Reports | File transfers within and between institutions |
 
----
+### Filtering Reports
 
-### 7.2 Managing Areas
+Each report page includes filter controls:
+- **Date From / Date To** — Restrict results to a date range.
+- **Institution / Area** — Filter by institution or geographic area (where applicable).
+- **Status** — Filter by letter/file status.
 
-Geographic areas (MOH areas, districts, provinces) define the administrative hierarchy.
+Click **Search** or **Generate** to run the report.
 
-| Action | Page |
-|---|---|
-| Create / Edit Area | `/national/admin/area.xhtml` |
-| List All Areas | `/national/admin/area_list.xhtml` |
-| Bulk MOH Area + User Creation | `/national/admin/add_multiple_moh_areas_with_users.xhtml` |
+### Exporting Reports
 
----
-
-### 7.3 Bulk Operations
-
-For rapid onboarding of institutions and users:
-
-| Action | Page |
-|---|---|
-| Add Multiple Institutions with a User | `/national/admin/add_multiple_institutions_with_a_user.xhtml` |
-| Add Multiple Users | `/national/admin/add_multiple_users.xhtml` |
-
----
-
-## 8. Reports & Analytics
-
-### 8.1 Institutional Reports
-
-Navigate to **Reports → Institutional Reports** (`/institution/reports_index.xhtml`).
-
-Available report categories:
-
-- **Received Letters Summary** — Count and list of letters received within a date range.
-- **Assignment Reports** — Letters assigned to staff, with status.
-- **Pending Actions** — Letters awaiting action by staff.
-- **Forwarded/Copied Letters** — Routing history.
-- **File Movement Reports** — File transfers within and between institutions.
-
-Use the date pickers and filter controls on each report page to narrow results. Most reports offer:
-
-- **Export to Excel** — Download data as a spreadsheet.
+Most reports offer:
+- **Export to Excel** — Download the data as a spreadsheet.
 - **Export to PDF** — Generate a printable report.
 
 ---
 
-### 8.2 National Reports
+## 12. Administration
 
-Navigate to **Reports → National Reports** (`/national/reports_index.xhtml`).
+**Menu:** Administration (top-level menu item)
 
-#### Letter Reports
+The Administration section is divided into Institution Administration (for institution-level admins) and National Administration (for system-wide admins).
 
-| Report | Page |
+### 12.1 Institution Administration
+
+Access: requires **Institution Administration** privilege.
+
+#### Managing Your Institution
+
+- View and edit institution name, address, contact details, and classification.
+- Configure **preferences** — institution-level defaults and settings.
+- Manage **authorized areas** — the geographic areas your institution operates within.
+- Manage **authorized institutions** — external institutions your staff can interact with.
+
+#### Managing Users
+
+| Task | Description |
 |---|---|
-| Daily Letter Counts | `/national/daily_counts_letters.xhtml` |
-| Institution-wise Letter Counts | `/national/institution_counts_letters.xhtml` |
+| **New User** | Create a user account for a staff member. Enter full name, username, email, and initial password. |
+| **User List** | View all users registered at your institution. |
+| **Edit User** | Update a user's name, email, or role. |
+| **Change Password** | Reset a user's password. |
+| **User Privileges** | Assign or remove individual privileges for a user (see [Section 14](#14-user-roles--privileges-reference)). |
 
-#### National Search
+#### Adding a New User — Step by Step
 
-Use the **National Search** (`/national/search.xhtml`) to query documents across all institutions simultaneously.
-
-#### Performance & Analysis
-
-| Report | Page |
-|---|---|
-| Institution Performance Report | `/national/institution_vice_peformance_report.xhtml` |
-| Count of Tests by Institution Type | `/national/count_of_tests_by_institution_type.xhtml` |
-| Count by Ordered Institution | `/national/count_of_tests_by_ordered_institution.xhtml` |
-| Count by RDHS | `/national/count_of_tests_by_rdhs.xhtml` |
-| Count by PDHS | `/national/count_of_tests_by_pdhs.xhtml` |
-| Positivity Rate by RDHS | `/national/positivity_rate_by_rdhs.xhtml` |
-
-#### District & Area Reports
-
-| Report | Page |
-|---|---|
-| District Counts | `/national/district_counts.xhtml` |
-| Results by MOH Area | `/national/count_of_results_by_moh_area.xhtml` |
-| Ordering by MOH Area | `/national/ordering_category_moh.xhtml` |
-| Ordering by District | `/national/ordering_category_district.xhtml` |
-
-#### Analysis Hub
-
-Navigate to `/national/analysis_index.xhtml` for access to all advanced analytical reports.
+1. Go to **Administration → New User**.
+2. Enter:
+   - **Full Name**
+   - **Username** (must be unique across the system)
+   - **Email Address**
+   - **Initial Password**
+3. Click **Save**.
+4. Go to **Administration → User Privileges**, select the new user, and assign the appropriate privileges.
+5. The user can now log in.
 
 ---
 
-## 9. User Profile & Account Settings
+### 12.2 National Administration
 
-All users can manage their own account from the **My Profile** section.
+Access: requires **System Administration** privilege.
 
-| Action | Page |
+National Administrators have system-wide access across all institutions.
+
+#### Managing All Institutions
+
+- **Institution List** — View and search all registered institutions.
+- **Institution List with Users** — See which users are active at each institution.
+- **Create Institution** — Register a new institution with its name, type, address, and area.
+- **Bulk: Add Multiple Institutions with a User** — Onboard multiple institutions at once.
+
+#### Managing Areas
+
+Geographic areas define the administrative hierarchy (MOH areas, districts, provinces).
+
+- **Area List** — View all configured areas.
+- **Create / Edit Area** — Add or modify an area's name and hierarchy level.
+- **Bulk: Add Multiple MOH Areas with Users** — Create multiple areas and associated user accounts in one operation.
+
+#### Managing Users (National Level)
+
+| Task | Description |
 |---|---|
-| View My Details | `/webUser/my_details.xhtml` |
-| Change My Password | `/webUser/my_password.xhtml` or `/change_my_password.xhtml` |
-| Change My Username | `/change_my_username.xhtml` |
-| Update My Personal Details | `/change_my_details.xhtml` |
-| Update My Institution Details | `/change_my_institution_details.xhtml` |
-| View My Privileges | `/webUser/privileges.xhtml` |
-| View My Transaction History | `/webUser/transactions.xhtml` |
-| View Suspicious Login Attempts | `/webUser/suspicious_logins.xhtml` |
-| Switch Institution | `/webUser/change_logged_institute.xhtml` |
+| **New User** | Create a national-level user account |
+| **User List** | List all users across all institutions |
+| **Edit User** | Modify any user's details |
+| **Reset Password** | Reset any user's password |
+| **Privilege Tree** | Configure the master list of available privileges |
+| **User Privileges** | Assign privileges to any user |
+| **Bulk Privilege Assignment** | Assign privileges to multiple users at once |
 
 ---
 
-## 10. User Roles & Privileges Reference
+## 13. Help
+
+**Menu:** Help
+
+The Help menu provides support resources:
+
+| Item | Description |
+|---|---|
+| **User Manual** | This document |
+| **Feedback** | Submit feedback or report an issue to the system administrators |
+| **Contact Us** | Contact details for support |
+| **About** | Version and system information |
+
+---
+
+## 14. User Roles & Privileges Reference
 
 ### Role Levels
 
-| Role Level | Description |
+| Role | Description |
 |---|---|
-| **National** | Full access to all institutions, areas, national reports, and system administration. |
-| **Institutional** | Access scoped to a single institution; manages that institution's documents and users. |
+| **National** | Full access to all institutions, areas, national reports, and system administration |
+| **Institutional** | Access scoped to a single institution |
 
-### Privilege Reference
+### Privileges
+
+Privileges control which menu items and actions are available to a user. They are assigned by administrators.
 
 #### File Management
 
-| Privilege | Description |
+| Privilege | What it allows |
 |---|---|
 | `Add_File` | Create new files |
 | `Edit_File` | Modify existing files |
 | `Transfer_File` | Transfer files to other users/institutions |
-| `Receive_File` | Accept files transferred to you |
+| `Receive_File` | Accept transferred files |
 | `Search_File` | Search the file registry |
 | `Retire_File` | Archive/close files |
 
 #### Institutional Mail Management
 
-| Privilege | Description |
+| Privilege | What it allows |
 |---|---|
 | `Add_Letter` | Record new received letters |
 | `Edit_Letter` | Modify letter details |
@@ -541,20 +581,20 @@ All users can manage their own account from the **My Profile** section.
 | `Retire_Letter` | Archive/close letters |
 | `Search_Letter` | Search the letter registry |
 | `Add_Actions_To_Letter` | Record actions taken on a letter |
-| `Remove_Actions_To_Letter` | Remove erroneously added actions |
+| `Remove_Actions_To_Letter` | Remove erroneously recorded actions |
 
 #### Mail Branch
 
-| Privilege | Description |
+| Privilege | What it allows |
 |---|---|
-| `Add_Letter_Postal_Branch` | Add letters at the postal/mail branch level |
+| `Add_Letter_Postal_Branch` | Add letters at the mail branch |
 | `Edit_Letter_Postal_Branch` | Edit mail branch letter entries |
 | `Retire_Letter_Postal_Branch` | Archive mail branch letters |
 | `Search_Letter_Postal_Branch` | Search mail branch letters |
 
 #### Institution Administration
 
-| Privilege | Description |
+| Privilege | What it allows |
 |---|---|
 | `Manage_Institution_Users` | Create and manage users within the institution |
 | `Manage_Authorised_Areas` | Configure authorized geographic areas |
@@ -562,7 +602,7 @@ All users can manage their own account from the **My Profile** section.
 
 #### System Administration (National)
 
-| Privilege | Description |
+| Privilege | What it allows |
 |---|---|
 | `Manage_Users` | Create and manage all users across all institutions |
 | `Manage_Metadata` | Manage system configuration metadata |
@@ -572,7 +612,7 @@ All users can manage their own account from the **My Profile** section.
 
 #### Monitoring & Evaluation
 
-| Privilege | Description |
+| Privilege | What it allows |
 |---|---|
 | `Monitoring_and_evaluation` | Access the M&E module |
 | `Monitoring_and_evaluation_reports` | View M&E reports |
@@ -581,47 +621,34 @@ All users can manage their own account from the **My Profile** section.
 
 ---
 
-## 11. Troubleshooting
+## 15. Troubleshooting
 
 ### I cannot log in
-
-- Verify your username and password are correct (passwords are case-sensitive).
-- Check that your account has not been deactivated — contact your Institution Admin.
+- Check that your username and password are correct (passwords are case-sensitive).
+- Your account may have been deactivated — contact your Institution Administrator.
 - Ensure your browser accepts cookies.
 
-### I do not see a menu item I expect
+### A menu item is missing
+- You may not have the required privilege. Contact your Institution Administrator to review your privileges.
 
-- Your account may not have the required privilege. Contact your Institution Administrator to review your privileges (`/institution/admin/user_privileges.xhtml`).
-
-### Session expired / Timeout page
-
-- Your session was idle for more than 60 minutes and has expired. Log in again. Any unsaved work will be lost.
+### My session expired
+- Sessions time out after 60 minutes of inactivity. Log in again. Unsaved work is lost.
 
 ### I cannot assign a letter to a user
-
-- Verify the user is active and belongs to your institution.
+- Confirm the user is active and belongs to your institution.
 - Confirm you have the `Assign_Letter` privilege.
 
-### I cannot find an institution when entering a letter
-
-- The institution may need to be added to the authorized institutions list. Contact your admin, or use the **Add Institution During Letter Entry** feature (`/institution/institution_at_letter_entry.xhtml`).
-
-### A forwarded letter is not appearing in my acceptance queue
-
-- Confirm the forwarding institution sent it to your institution/user account specifically.
+### A forwarded letter is not in my queue
 - Check both queues:
-  - Institution-level: `/institution/accept_copy_forwards.xhtml`
-  - Personal: `/institution/accept_my_copy_forwarded_letters.xhtml`
+  - **Institution-level:** Receive Letters → Accept Letters
+  - **Personal:** My Letters → Receive Copy/Forwarded Letters
 
 ### I need to reset a user's password
-
-- Institution Admins: go to `/institution/admin/user_password.xhtml` and select the user.
-- National Admins: go to `/national/admin/user_password.xhtml`.
+- Institution Admins: go to **Administration → Change Password** and select the user.
+- National Admins: go to the national user list and select the user.
 
 ### Reporting an issue
-
-- Use the **Feedback** page (`/feedback.xhtml`) to submit a report to the system administrators.
-- Refer to the **Troubleshooter** (`/troubleschooter.xhtml`) for guided diagnostics.
+- Use **Help → Feedback** to submit a report to the system administrators.
 
 ---
 
