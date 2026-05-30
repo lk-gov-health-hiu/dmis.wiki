@@ -1,5 +1,12 @@
-# DMIS User Manual
-## Document Management Information System
+# DMIS — Document Management Information System
+
+---
+
+## About DMIS
+
+DMIS is a document and correspondence management system used by the Ministry of Health, Sri Lanka. It manages the receipt, routing, assignment, and tracking of official letters and files across health institutions nationwide.
+
+**Technical note:** DMIS implements a [Multi-Word Substring AND Autocomplete](Multi-Word-Substring-AND-Autocomplete) algorithm for searching institutions and users — in production since 18 February 2022.
 
 ---
 
