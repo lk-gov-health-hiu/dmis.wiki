@@ -38,6 +38,7 @@ DMIS is a document and correspondence management system used by the Ministry of 
    - [New Letter](#91-new-letter)
    - [New Internal Memo](#92-new-internal-memo)
    - [Letter Creation Registry](#93-letter-creation-registry)
+   - [Import Letters from PDF (AI-assisted)](Importing-Letters-from-PDF)
 10. [My Letters](#10-my-letters)
     - [Accept Assigned Letters](#101-accept-assigned-letters)
     - [My Assigned & Accepted Letter List](#102-my-assigned--accepted-letter-list)
@@ -362,6 +363,15 @@ Create an internal memo for circulation within your institution.
 **Menu:** Create → Letter Creation Registry
 
 A registry of all outgoing letters and memos generated through the system. Use this to track letters you have created, review their status, and confirm they were received by the destination.
+
+### 9.4 Import Letters from PDF (AI-assisted)
+
+**Menu:** Create → Import Letters from PDF
+
+Upload a single PDF containing many letters separated by blank pages; DMIS uses
+your own Claude API key to split and read them, then proposes the registry
+details for you to review and create one by one. See the full guide:
+**[Importing Letters from PDF](Importing-Letters-from-PDF)**.
 
 ---
 
