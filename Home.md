@@ -44,6 +44,7 @@ DMIS is a document and correspondence management system used by the Ministry of 
     - [My Assigned & Accepted Letter List](#102-my-assigned--accepted-letter-list)
     - [Receive Copy/Forwarded Letters](#103-receive-copyforwarded-letters)
     - [My Received Copy/Forwarded Letters](#104-my-received-copyforwarded-letters)
+    - [Working with My Assigned Letters via the API](Working-with-My-Assigned-Letters-via-the-API)
 11. [Reports](#11-reports)
 12. [Administration](#12-administration)
     - [Institution Administration](#121-institution-administration)
@@ -391,6 +392,10 @@ Letters that an administrator or senior user has specifically assigned to you ap
 4. Once accepted, the letter moves to your [Assigned & Accepted Letter List](#102-my-assigned--accepted-letter-list).
 
 > Accepting a letter means you take responsibility for actioning it. You should record any actions you take (see the letter detail view).
+
+> **Prefer to automate this?** The same accept → action → reassign workflow is
+> available over the REST API. See
+> **[Working with My Assigned Letters via the API](Working-with-My-Assigned-Letters-via-the-API)**.
 
 ---
 
